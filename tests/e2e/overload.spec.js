@@ -28,6 +28,9 @@ for (const [name, make] of Object.entries(CASES)) {
     await open(page);
     const text = make();
     await page.locator('#input').evaluate((el, t) => { el.value = t; }, text);
+    // A real paste draws the paste box before Check is pressed; wait for that here too,
+    // so the time below is the check itself and not the box's first layout.
+    await page.evaluate(() => new Promise((r) => { document.getElementById('input').getBoundingClientRect(); requestAnimationFrame(() => requestAnimationFrame(r)); }));
     // Time the check itself inside the page, from the button press to the result or message.
     const took = await page.evaluate(() => new Promise((resolve) => {
       const start = performance.now();
