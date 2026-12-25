@@ -1,0 +1,18 @@
+{
+  "name": "seethrough",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tests and checks for SeeThrough. The site itself has no build step and no runtime packages.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/check-code.mjs && node scripts/validate-rules.mjs && node scripts/build-checks-doc.mjs --check",
+    "test:unit": "node --test tests/unit/unicode.test.mjs tests/unit/patterns.test.mjs tests/unit/mime.test.mjs tests/unit/markdown.test.mjs tests/unit/links.test.mjs",
+    "test:e2e": "playwright test",
+    "test": "npm run check && npm run test:unit && npm run test:e2e"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "ajv": "8.20.0"
+  }
+}

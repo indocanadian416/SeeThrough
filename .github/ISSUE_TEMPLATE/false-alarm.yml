@@ -1,0 +1,16 @@
+name: False alarm
+description: SeeThrough flagged ordinary content.
+labels: [false-alarm]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Do not post real emails, CVs, web pages or secrets.** Use made-up text with `.example` addresses. Anything you post here is public.
+  - type: textarea
+    id: sample
+    attributes: { label: "A small made-up example that is wrongly flagged", render: html }
+    validations: { required: true }
+  - type: textarea
+    id: why
+    attributes: { label: "Why is it ordinary?" }
+    validations: { required: true }

@@ -1,0 +1,19 @@
+name: Missed hidden text
+description: SeeThrough did not show something an AI could read.
+labels: [missed]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Do not post real emails, CVs, web pages or secrets.** Use made-up text with `.example` addresses. Anything you post here is public.
+  - type: textarea
+    id: sample
+    attributes: { label: "A small made-up example that shows the problem", render: html }
+    validations: { required: true }
+  - type: textarea
+    id: expected
+    attributes: { label: "What should SeeThrough have shown?" }
+    validations: { required: true }
+  - type: input
+    id: browser
+    attributes: { label: "Browser and version", placeholder: "e.g. Firefox 147 on Windows 11" }

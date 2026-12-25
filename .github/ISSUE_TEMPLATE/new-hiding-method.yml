@@ -1,0 +1,19 @@
+name: New hiding method
+description: A way of hiding text from people that SeeThrough does not know yet.
+labels: [new-method]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Do not post real emails, CVs, web pages or secrets.** Use made-up text with `.example` addresses. Anything you post here is public.
+        Describe the method; please do not post a ready-made attack aimed at a real product.
+  - type: textarea
+    id: method
+    attributes: { label: "How the text is hidden" }
+    validations: { required: true }
+  - type: textarea
+    id: sample
+    attributes: { label: "A small made-up example", render: html }
+  - type: input
+    id: source
+    attributes: { label: "Where you read about it (optional link)" }

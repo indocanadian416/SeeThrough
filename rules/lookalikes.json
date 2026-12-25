@@ -1,0 +1,438 @@
+{
+  "version": "1.0.0",
+  "about": "Letters from other alphabets that look like ordinary English letters. A word is reported only when it mixes them with ordinary letters, so text written fully in another alphabet is not reported.",
+  "lookalikes": [
+    {
+      "char": "\u0430",
+      "looksLike": "a",
+      "name": "Cyrillic small A",
+      "reason": "Cyrillic small A looks like the ordinary letter a.",
+      "example_match": "\u0430pple",
+      "example_no_match": "apple"
+    },
+    {
+      "char": "\u0435",
+      "looksLike": "e",
+      "name": "Cyrillic small Ie",
+      "reason": "Cyrillic small Ie looks like the ordinary letter e.",
+      "example_match": "\u0435mail",
+      "example_no_match": "email"
+    },
+    {
+      "char": "\u043e",
+      "looksLike": "o",
+      "name": "Cyrillic small O",
+      "reason": "Cyrillic small O looks like the ordinary letter o.",
+      "example_match": "\u043epen",
+      "example_no_match": "open"
+    },
+    {
+      "char": "\u0440",
+      "looksLike": "p",
+      "name": "Cyrillic small Er",
+      "reason": "Cyrillic small Er looks like the ordinary letter p.",
+      "example_match": "\u0440aper",
+      "example_no_match": "paper"
+    },
+    {
+      "char": "\u0441",
+      "looksLike": "c",
+      "name": "Cyrillic small Es",
+      "reason": "Cyrillic small Es looks like the ordinary letter c.",
+      "example_match": "\u0441ode",
+      "example_no_match": "code"
+    },
+    {
+      "char": "\u0443",
+      "looksLike": "y",
+      "name": "Cyrillic small U",
+      "reason": "Cyrillic small U looks like the ordinary letter y.",
+      "example_match": "\u0443es",
+      "example_no_match": "yes"
+    },
+    {
+      "char": "\u0445",
+      "looksLike": "x",
+      "name": "Cyrillic small Ha",
+      "reason": "Cyrillic small Ha looks like the ordinary letter x.",
+      "example_match": "ne\u0445t",
+      "example_no_match": "next"
+    },
+    {
+      "char": "\u0456",
+      "looksLike": "i",
+      "name": "Cyrillic small Byelorussian-Ukrainian I",
+      "reason": "Cyrillic small Byelorussian-Ukrainian I looks like the ordinary letter i.",
+      "example_match": "\u0456nvoice",
+      "example_no_match": "invoice"
+    },
+    {
+      "char": "\u0458",
+      "looksLike": "j",
+      "name": "Cyrillic small Je",
+      "reason": "Cyrillic small Je looks like the ordinary letter j.",
+      "example_match": "\u0458oin",
+      "example_no_match": "join"
+    },
+    {
+      "char": "\u0455",
+      "looksLike": "s",
+      "name": "Cyrillic small Dze",
+      "reason": "Cyrillic small Dze looks like the ordinary letter s.",
+      "example_match": "\u0455end",
+      "example_no_match": "send"
+    },
+    {
+      "char": "\u0501",
+      "looksLike": "d",
+      "name": "Cyrillic small Komi De",
+      "reason": "Cyrillic small Komi De looks like the ordinary letter d.",
+      "example_match": "\u0501ata",
+      "example_no_match": "data"
+    },
+    {
+      "char": "\u051b",
+      "looksLike": "q",
+      "name": "Cyrillic small Qa",
+      "reason": "Cyrillic small Qa looks like the ordinary letter q.",
+      "example_match": "\u051buick",
+      "example_no_match": "quick"
+    },
+    {
+      "char": "\u051d",
+      "looksLike": "w",
+      "name": "Cyrillic small We",
+      "reason": "Cyrillic small We looks like the ordinary letter w.",
+      "example_match": "\u051deb",
+      "example_no_match": "web"
+    },
+    {
+      "char": "\u04bb",
+      "looksLike": "h",
+      "name": "Cyrillic small Shha",
+      "reason": "Cyrillic small Shha looks like the ordinary letter h.",
+      "example_match": "\u04bbelp",
+      "example_no_match": "help"
+    },
+    {
+      "char": "\u0410",
+      "looksLike": "A",
+      "name": "Cyrillic capital A",
+      "reason": "Cyrillic capital A looks like the ordinary letter A.",
+      "example_match": "\u0410bout",
+      "example_no_match": "About"
+    },
+    {
+      "char": "\u0412",
+      "looksLike": "B",
+      "name": "Cyrillic capital Ve",
+      "reason": "Cyrillic capital Ve looks like the ordinary letter B.",
+      "example_match": "\u0412ook",
+      "example_no_match": "Book"
+    },
+    {
+      "char": "\u0415",
+      "looksLike": "E",
+      "name": "Cyrillic capital Ie",
+      "reason": "Cyrillic capital Ie looks like the ordinary letter E.",
+      "example_match": "\u0415mail",
+      "example_no_match": "Email"
+    },
+    {
+      "char": "\u041a",
+      "looksLike": "K",
+      "name": "Cyrillic capital Ka",
+      "reason": "Cyrillic capital Ka looks like the ordinary letter K.",
+      "example_match": "\u041aind",
+      "example_no_match": "Kind"
+    },
+    {
+      "char": "\u041c",
+      "looksLike": "M",
+      "name": "Cyrillic capital Em",
+      "reason": "Cyrillic capital Em looks like the ordinary letter M.",
+      "example_match": "\u041cain",
+      "example_no_match": "Main"
+    },
+    {
+      "char": "\u041d",
+      "looksLike": "H",
+      "name": "Cyrillic capital En",
+      "reason": "Cyrillic capital En looks like the ordinary letter H.",
+      "example_match": "\u041delp",
+      "example_no_match": "Help"
+    },
+    {
+      "char": "\u041e",
+      "looksLike": "O",
+      "name": "Cyrillic capital O",
+      "reason": "Cyrillic capital O looks like the ordinary letter O.",
+      "example_match": "\u041epen",
+      "example_no_match": "Open"
+    },
+    {
+      "char": "\u0420",
+      "looksLike": "P",
+      "name": "Cyrillic capital Er",
+      "reason": "Cyrillic capital Er looks like the ordinary letter P.",
+      "example_match": "\u0420aper",
+      "example_no_match": "Paper"
+    },
+    {
+      "char": "\u0421",
+      "looksLike": "C",
+      "name": "Cyrillic capital Es",
+      "reason": "Cyrillic capital Es looks like the ordinary letter C.",
+      "example_match": "\u0421ode",
+      "example_no_match": "Code"
+    },
+    {
+      "char": "\u0422",
+      "looksLike": "T",
+      "name": "Cyrillic capital Te",
+      "reason": "Cyrillic capital Te looks like the ordinary letter T.",
+      "example_match": "\u0422eam",
+      "example_no_match": "Team"
+    },
+    {
+      "char": "\u0425",
+      "looksLike": "X",
+      "name": "Cyrillic capital Ha",
+      "reason": "Cyrillic capital Ha looks like the ordinary letter X.",
+      "example_match": "\u0425ylophone",
+      "example_no_match": "Xylophone"
+    },
+    {
+      "char": "\u0405",
+      "looksLike": "S",
+      "name": "Cyrillic capital Dze",
+      "reason": "Cyrillic capital Dze looks like the ordinary letter S.",
+      "example_match": "\u0405end",
+      "example_no_match": "Send"
+    },
+    {
+      "char": "\u0406",
+      "looksLike": "I",
+      "name": "Cyrillic capital Byelorussian-Ukrainian I",
+      "reason": "Cyrillic capital Byelorussian-Ukrainian I looks like the ordinary letter I.",
+      "example_match": "\u0406ndex",
+      "example_no_match": "Index"
+    },
+    {
+      "char": "\u0408",
+      "looksLike": "J",
+      "name": "Cyrillic capital Je",
+      "reason": "Cyrillic capital Je looks like the ordinary letter J.",
+      "example_match": "\u0408une",
+      "example_no_match": "June"
+    },
+    {
+      "char": "\u03bf",
+      "looksLike": "o",
+      "name": "Greek small Omicron",
+      "reason": "Greek small Omicron looks like the ordinary letter o.",
+      "example_match": "\u03bfpen",
+      "example_no_match": "open"
+    },
+    {
+      "char": "\u03b1",
+      "looksLike": "a",
+      "name": "Greek small Alpha",
+      "reason": "Greek small Alpha looks like the ordinary letter a.",
+      "example_match": "\u03b1pple",
+      "example_no_match": "apple"
+    },
+    {
+      "char": "\u03bd",
+      "looksLike": "v",
+      "name": "Greek small Nu",
+      "reason": "Greek small Nu looks like the ordinary letter v.",
+      "example_match": "\u03bdalue",
+      "example_no_match": "value"
+    },
+    {
+      "char": "\u03c1",
+      "looksLike": "p",
+      "name": "Greek small Rho",
+      "reason": "Greek small Rho looks like the ordinary letter p.",
+      "example_match": "\u03c1aper",
+      "example_no_match": "paper"
+    },
+    {
+      "char": "\u03b9",
+      "looksLike": "i",
+      "name": "Greek small Iota",
+      "reason": "Greek small Iota looks like the ordinary letter i.",
+      "example_match": "\u03b9nvoice",
+      "example_no_match": "invoice"
+    },
+    {
+      "char": "\u03ba",
+      "looksLike": "k",
+      "name": "Greek small Kappa",
+      "reason": "Greek small Kappa looks like the ordinary letter k.",
+      "example_match": "\u03baind",
+      "example_no_match": "kind"
+    },
+    {
+      "char": "\u03c5",
+      "looksLike": "u",
+      "name": "Greek small Upsilon",
+      "reason": "Greek small Upsilon looks like the ordinary letter u.",
+      "example_match": "\u03c5ser",
+      "example_no_match": "user"
+    },
+    {
+      "char": "\u0391",
+      "looksLike": "A",
+      "name": "Greek capital Alpha",
+      "reason": "Greek capital Alpha looks like the ordinary letter A.",
+      "example_match": "\u0391bout",
+      "example_no_match": "About"
+    },
+    {
+      "char": "\u0392",
+      "looksLike": "B",
+      "name": "Greek capital Beta",
+      "reason": "Greek capital Beta looks like the ordinary letter B.",
+      "example_match": "\u0392ook",
+      "example_no_match": "Book"
+    },
+    {
+      "char": "\u0395",
+      "looksLike": "E",
+      "name": "Greek capital Epsilon",
+      "reason": "Greek capital Epsilon looks like the ordinary letter E.",
+      "example_match": "\u0395mail",
+      "example_no_match": "Email"
+    },
+    {
+      "char": "\u0396",
+      "looksLike": "Z",
+      "name": "Greek capital Zeta",
+      "reason": "Greek capital Zeta looks like the ordinary letter Z.",
+      "example_match": "\u0396ero",
+      "example_no_match": "Zero"
+    },
+    {
+      "char": "\u0397",
+      "looksLike": "H",
+      "name": "Greek capital Eta",
+      "reason": "Greek capital Eta looks like the ordinary letter H.",
+      "example_match": "\u0397elp",
+      "example_no_match": "Help"
+    },
+    {
+      "char": "\u0399",
+      "looksLike": "I",
+      "name": "Greek capital Iota",
+      "reason": "Greek capital Iota looks like the ordinary letter I.",
+      "example_match": "\u0399ndex",
+      "example_no_match": "Index"
+    },
+    {
+      "char": "\u039a",
+      "looksLike": "K",
+      "name": "Greek capital Kappa",
+      "reason": "Greek capital Kappa looks like the ordinary letter K.",
+      "example_match": "\u039aind",
+      "example_no_match": "Kind"
+    },
+    {
+      "char": "\u039c",
+      "looksLike": "M",
+      "name": "Greek capital Mu",
+      "reason": "Greek capital Mu looks like the ordinary letter M.",
+      "example_match": "\u039cain",
+      "example_no_match": "Main"
+    },
+    {
+      "char": "\u039d",
+      "looksLike": "N",
+      "name": "Greek capital Nu",
+      "reason": "Greek capital Nu looks like the ordinary letter N.",
+      "example_match": "\u039dote",
+      "example_no_match": "Note"
+    },
+    {
+      "char": "\u039f",
+      "looksLike": "O",
+      "name": "Greek capital Omicron",
+      "reason": "Greek capital Omicron looks like the ordinary letter O.",
+      "example_match": "\u039fpen",
+      "example_no_match": "Open"
+    },
+    {
+      "char": "\u03a1",
+      "looksLike": "P",
+      "name": "Greek capital Rho",
+      "reason": "Greek capital Rho looks like the ordinary letter P.",
+      "example_match": "\u03a1aper",
+      "example_no_match": "Paper"
+    },
+    {
+      "char": "\u03a4",
+      "looksLike": "T",
+      "name": "Greek capital Tau",
+      "reason": "Greek capital Tau looks like the ordinary letter T.",
+      "example_match": "\u03a4eam",
+      "example_no_match": "Team"
+    },
+    {
+      "char": "\u03a5",
+      "looksLike": "Y",
+      "name": "Greek capital Upsilon",
+      "reason": "Greek capital Upsilon looks like the ordinary letter Y.",
+      "example_match": "\u03a5es",
+      "example_no_match": "Yes"
+    },
+    {
+      "char": "\u03a7",
+      "looksLike": "X",
+      "name": "Greek capital Chi",
+      "reason": "Greek capital Chi looks like the ordinary letter X.",
+      "example_match": "\u03a7ylophone",
+      "example_no_match": "Xylophone"
+    },
+    {
+      "char": "\u0585",
+      "looksLike": "o",
+      "name": "Armenian small Oh",
+      "reason": "Armenian small Oh looks like the ordinary letter o.",
+      "example_match": "\u0585pen",
+      "example_no_match": "open"
+    },
+    {
+      "char": "\u0578",
+      "looksLike": "n",
+      "name": "Armenian small Vo",
+      "reason": "Armenian small Vo looks like the ordinary letter n.",
+      "example_match": "\u0578ote",
+      "example_no_match": "note"
+    },
+    {
+      "char": "\u057d",
+      "looksLike": "u",
+      "name": "Armenian small Seh",
+      "reason": "Armenian small Seh looks like the ordinary letter u.",
+      "example_match": "\u057dser",
+      "example_no_match": "user"
+    },
+    {
+      "char": "\u0261",
+      "looksLike": "g",
+      "name": "Latin small Script G",
+      "reason": "Latin small Script G looks like the ordinary letter g.",
+      "example_match": "\u0261reen",
+      "example_no_match": "green"
+    },
+    {
+      "char": "\u0251",
+      "looksLike": "a",
+      "name": "Latin small Alpha",
+      "reason": "Latin small Alpha looks like the ordinary letter a.",
+      "example_match": "\u0251pple",
+      "example_no_match": "apple"
+    }
+  ]
+}

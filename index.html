@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; frame-src 'none'; child-src 'none'; worker-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types seethrough">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SeeThrough: what does the AI see that you don't?</title>
+<meta name="description" content="Paste an email, web page, CV or AI skill and see what an AI reads that you can't: hidden text, comments, invisible characters and disguised links. Free, and nothing you paste leaves your browser.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f8fafc" media="(prefers-color-scheme: light)">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SeeThrough: what does the AI see that you don't?">
+<meta property="og:description" content="Check for hidden orders before you give an email, web page, CV or AI skill to an AI. Free, and nothing you paste leaves your browser.">
+<meta property="og:url" content="https://indocanadian416.github.io/SeeThrough/">
+<meta property="og:image" content="https://indocanadian416.github.io/SeeThrough/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SeeThrough logo: a simple eye, beside the question what does the AI see that you don't?">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/fonts/barlow-semi-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+<script type="module" src="assets/js/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the checker</a>
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="./" aria-label="SeeThrough home">
+      <img src="assets/img/logo.svg" alt="" width="36" height="36">
+      <span>SeeThrough</span>
+    </a>
+    <p class="tag">Check for hidden orders before you give anything to an AI.</p>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <section class="hero" aria-labelledby="page-h">
+    <h1 id="page-h">What does the AI see that you don't?</h1>
+    <p class="lead">People hide instructions in emails, web pages and files. You can't see them, but an AI assistant reads them and may obey.</p>
+  </section>
+
+  <section id="framed" class="panel notice-panel" hidden>
+    <h2>Open SeeThrough on its own page</h2>
+    <p>SeeThrough is being shown inside another website, so it has switched itself off. <a href="https://indocanadian416.github.io/SeeThrough/" target="_blank" rel="noopener noreferrer">Open SeeThrough directly</a>.</p>
+  </section>
+
+  <section id="nojs" class="panel notice-panel">
+    <h2>Checking needs JavaScript</h2>
+    <p>SeeThrough checks everything inside your browser, so it needs JavaScript switched on. Nothing you paste is ever sent anywhere, with or without JavaScript.</p>
+  </section>
+
+  <section id="checker" class="panel checker" aria-labelledby="checker-h">
+    <h2 id="checker-h" class="sr-only">Check something</h2>
+    <ol class="how-steps">
+      <li><span class="step-n" aria-hidden="true">1</span><span>Copy the email, web page, CV or AI skill you want to check.</span></li>
+      <li><span class="step-n" aria-hidden="true">2</span><span>Paste it into the box and press Check it.</span></li>
+      <li><span class="step-n" aria-hidden="true">3</span><span>Compare what you see with what the AI reads. Red means a hidden order.</span></li>
+    </ol>
+
+    <label for="input" class="box-title">Paste the content you want to check</label>
+    <p id="input-hint" class="help">Paste here. This is not a search box, so paste the content itself, not a question or a web address.</p>
+    <textarea id="input" spellcheck="false" autocomplete="off" autocapitalize="off" aria-describedby="input-hint msg"></textarea>
+
+    <div id="pasted-note" class="inline-note" hidden>
+      <p>You pasted formatted text, so its hidden formatting will be checked too.</p>
+      <button id="use-plain" type="button" class="btn btn-small">Use plain text instead</button>
+    </div>
+    <p id="file-note" class="inline-note" hidden></p>
+
+    <div class="actions">
+      <button id="check" type="button" class="btn">Check it</button>
+      <button id="clear" type="button" class="btn btn-ghost">Clear</button>
+      <p id="msg" class="err" role="alert"></p>
+    </div>
+
+    <p class="upload-line">Nothing you paste leaves this browser tab. Have it saved as a file? <button id="upload" type="button" class="link-button">Upload it from your computer</button></p>
+    <input id="file" type="file" class="sr-only" tabindex="-1" aria-hidden="true" accept=".html,.htm,.eml,.md,.markdown,.txt,.text,text/html,message/rfc822,text/markdown,text/plain">
+
+    <div class="examples" role="group" aria-labelledby="examples-h">
+      <p id="examples-h" class="examples-title">New here? Try an example</p>
+      <div class="example-buttons">
+        <button type="button" class="btn btn-small" data-sample="invoice">Invoice email</button>
+        <button type="button" class="btn btn-small" data-sample="cv">Job CV</button>
+        <button type="button" class="btn btn-small" data-sample="webpage">Web page</button>
+        <button type="button" class="btn btn-small" data-sample="skill">AI skill (README)</button>
+      </div>
+      <p class="help">The examples are made-up, harmless test text.</p>
+    </div>
+  </section>
+
+  <section id="results" class="results" aria-labelledby="banner-text" hidden>
+    <div id="banner" class="headline" data-level="idle" tabindex="-1">
+      <div class="headline-icon" aria-hidden="true">
+        <svg class="icon icon-danger" viewBox="0 0 24 24"><path d="M12 3 2 21h20L12 3z"/><path d="M12 10v5"/><path d="M12 18h.01"/></svg>
+        <svg class="icon icon-warn" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v6"/><path d="M12 16.5h.01"/></svg>
+        <svg class="icon icon-none" viewBox="0 0 24 24"><path d="M2 12c2.6-4.5 6-7 10-7s7.4 2.5 10 7c-2.6 4.5-6 7-10 7s-7.4-2.5-10-7z"/><circle cx="12" cy="12" r="3"/></svg>
+        <svg class="icon icon-failed" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m9 9 6 6"/><path d="m15 9-6 6"/></svg>
+        <svg class="icon icon-idle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+      </div>
+      <div>
+        <h2 id="banner-text">Checking…</h2>
+        <p id="banner-sub"></p>
+        <p id="banner-extra"></p>
+      </div>
+    </div>
+    <p id="status" class="sr-only" role="status" aria-atomic="true"></p>
+
+    <div id="result-body" hidden>
+      <dl id="email-head" class="email-head" hidden></dl>
+      <div id="previews" class="previews">
+        <section class="panel preview" aria-labelledby="see-h">
+          <h3 id="see-h">What you see</h3>
+          <p class="help">The content as a person sees it. Links, pictures and scripts are switched off.</p>
+          <div class="frame-box" id="see-box"><iframe id="frame-see" title="What you see" sandbox="allow-same-origin" srcdoc=""></iframe></div>
+        </section>
+        <section class="panel preview" aria-labelledby="ai-h">
+          <h3 id="ai-h">What the AI reads</h3>
+          <p class="help">Everything an AI assistant could read, with hidden parts marked in red, amber and grey.</p>
+          <div class="frame-box"><iframe id="frame-ai" title="What the AI reads" sandbox="allow-same-origin" srcdoc=""></iframe></div>
+        </section>
+      </div>
+
+      <section class="panel" aria-labelledby="found-h">
+        <h3 id="found-h">What we found</h3>
+        <ol id="findings" class="findings"></ol>
+        <ul id="notes" class="notes help"></ul>
+        <div class="actions">
+          <button id="copy-visible" type="button" class="btn btn-ghost">Copy the visible text only</button>
+          <p id="copy-status" class="help" role="status"></p>
+        </div>
+        <textarea id="copy-fallback" class="copy-fallback" readonly hidden aria-label="Visible text to copy"></textarea>
+      </section>
+    </div>
+  </section>
+
+  <section class="panel help-panel" aria-labelledby="what-h">
+    <h2 id="what-h">What can I check?</h2>
+    <details class="more">
+      <summary>An email</summary>
+      <p>In Gmail on a computer, open the email, choose the three-dot menu, then Show original, then Copy to clipboard. Paste the result here. Other email programs call this "view source" or "show original".</p>
+    </details>
+    <details class="more">
+      <summary>A web page</summary>
+      <p>Right-click the page and choose View page source, then copy everything and paste it here. SeeThrough cannot open a web address for you.</p>
+    </details>
+    <details class="more">
+      <summary>An AI skill or README</summary>
+      <p>A skill is a small instruction file, usually called SKILL.md, that teaches an AI how to do a job. On GitHub, open the file, choose Raw, then copy everything and paste it here.</p>
+    </details>
+    <details class="more">
+      <summary>A CV or document</summary>
+      <p>Paste the text of the document. PDF and Word files are not supported yet, so this is only a partial check: hidden formatting inside those files is not seen.</p>
+    </details>
+    <details class="more">
+      <summary>What the colours mean</summary>
+      <ul>
+        <li><strong>Red</strong> is hidden text that gives an AI an order.</li>
+        <li><strong>Amber</strong> is hidden, disguised or worth a second look, but may be harmless.</li>
+        <li><strong>Grey</strong> is an ordinary comment.</li>
+      </ul>
+    </details>
+  </section>
+
+  <section class="panel" aria-labelledby="limits-h">
+    <h2 id="limits-h">What this can and can't tell you</h2>
+    <ul class="plain-list">
+      <li>It shows text a person can't see but an AI can read: hidden styling, comments, picture descriptions, invisible characters and disguised links.</li>
+      <li>It looks for English wording that gives orders to an AI. Orders in other languages are shown, but not recognised as orders.</li>
+      <li>It can't read PDFs, Word files or text inside pictures, and it can't open a web address.</li>
+      <li>It can't see content that a website's own scripts add after the page loads.</li>
+      <li>A particular AI tool may read the content differently, and new tricks can be missed.</li>
+      <li>"These checks found nothing hidden" does not prove something is harmless. It is a helper, not a guarantee.</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>SeeThrough is independent and not affiliated with any AI company. It is a helper, not a guarantee.</p>
+    <p>Created by <a href="https://github.com/indocanadian416" rel="noopener noreferrer">Pratik</a> · <a href="https://github.com/indocanadian416/SeeThrough" rel="noopener noreferrer">Source</a> · <a href="https://github.com/indocanadian416/SeeThrough/blob/main/LICENSE" rel="noopener noreferrer">MIT licence</a> · <a href="https://indocanadian416.github.io/KillSwitch/" rel="noopener noreferrer">KillSwitch</a> · <a href="https://indocanadian416.github.io/PatchGap/" rel="noopener noreferrer">PatchGap</a></p>
+  </div>
+</footer>
+</body>
+</html>

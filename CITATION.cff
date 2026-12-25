@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you refer to SeeThrough, please cite it as below."
+title: "SeeThrough"
+abstract: "A free page that shows hidden instructions in emails, web pages, CVs and AI skills before you give them to an AI. Everything runs in the browser."
+type: software
+authors:
+  - alias: indocanadian416
+    given-names: Pratik
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/indocanadian416/SeeThrough"
+url: "https://indocanadian416.github.io/SeeThrough/"
+keywords:
+  - prompt injection
+  - hidden text
+  - AI safety
